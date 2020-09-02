@@ -1,8 +1,5 @@
-Welcome to the discrete-wavelet-transform-with-R wiki!
-`
-install.packages("rdwd")
-library("wavethresh")
-library(rdwd)
-link <- selectDWD("Potsdam", res="daily", var="kl", per="recent")
-file <- dataDWD(link, read=FALSE, dir="DWDdata", quiet=TRUE, force=NA)
-clim <- readDWD(file, varnames=TRUE)`
+# Welcome to the discrete-wavelet-transform-with-R wiki!
+
+## Haar Wavelet Universal Thresholding 10 fold Cross Validation 
+
+[Haar- Universal-10 Fold](https://github.com/gokcenurmercan/discrete-wavelet-transform-with-R/commit/55d4f0dde85d405561bb78f313b4f62f91fce45c)
